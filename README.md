@@ -1,12 +1,16 @@
 # Your Wallet the Day After Payday: One Honest Line
 
-[![Competition](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/badge)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
-[![Rank](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/rank.svg?owner=Qeiii87&repo=u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
-[![Reward](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/reward.svg?owner=Qeiii87&repo=u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
+[![make.fun · u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22](https://make.fun/badge/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22.svg)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
+[![rank](https://make.fun/badge/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/Qeiii87/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/rank.svg)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
+[![reward](https://make.fun/badge/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/Qeiii87/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22/reward.svg)](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
 
-Entry for the [make.fun bounty "Your Wallet the Day After Payday: One Honest Line"](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22).
+[Your Wallet the Day After Payday: One Honest Line — make.fun bounty](https://make.fun/bounty/u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22)
 
-`main.ts` writes one honest line — what a wallet would say the day after payday — to `/output/entry.txt`.
+## What it is
+
+`main.ts` writes one honest line (150 characters) to `/output/entry.txt` — the state of a wallet the day after payday.
+
+## The entry
 
 > Payday was yesterday. Rent took my lungs, the Steam sale took a kidney, and one 'small' sushi order finished me off — I'm a receipt with opinions now.
 
@@ -16,4 +20,4 @@ Entry for the [make.fun bounty "Your Wallet the Day After Payday: One Honest Lin
 node main.ts
 ```
 
-The output directory defaults to `/output` and can be overridden with `MAKEFUN_OUTPUT_DIR`.
+It writes the line above to `/output/entry.txt`.
